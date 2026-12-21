@@ -280,6 +280,7 @@ Open `website/index.html` using a web browser.
 - Processed analytical datasets
 - Strategic marketing recommendations
 - Campaign profitability and experimental design
+- [Download Excel Analysis Workbook](https://github.com/nagarisn/instacart-marketing-intelligence/raw/main/Instacart_Analysis.xlsx)
 
 The Excel workbook and live Azure dashboard links will be added upon
 final deployment.
