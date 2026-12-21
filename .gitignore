@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw datasets
+data/raw/
+*.zip
+
+# Python environments
+.venv/
+__pycache__/
+
+# Mac system files
+.DS_Store
+
+# Website dependencies
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.local
