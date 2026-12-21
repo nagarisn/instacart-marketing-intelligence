@@ -282,8 +282,11 @@ Open `website/index.html` using a web browser.
 - Campaign profitability and experimental design
 - [Download Excel Analysis Workbook](https://github.com/nagarisn/instacart-marketing-intelligence/raw/main/Instacart_Analysis.xlsx)
 
-The Excel workbook and live Azure dashboard links will be added upon
-final deployment.
+## Live Dashboard
+
+[View Instacart Marketing Intelligence Dashboard](https://brave-stone-09f194010.4.azurestaticapps.net)
+
+Hosted using Microsoft Azure Static Web Apps with automated CI/CD through GitHub Actions.
 
 ## Limitations
 
